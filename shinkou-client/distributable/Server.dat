@@ -1,0 +1,9 @@
+[Header]
+GroupAmount=1
+Group1=Group1
+
+[Group1]
+ServerAmount=1
+
+Server1=Shinkou
+Ip1=127.0.0.1

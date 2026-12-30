@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32"><Configuration>Debug</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32"><Configuration>Release</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{6CC4244F-FFF3-47D1-A2F7-09BFF9890E2E}</ProjectGuid>
+    <RootNamespace>AccountServer</RootNamespace>
+    <ProjectName>AccountServer</ProjectName>
+    <Keyword>MFCProj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Static</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <Import Project="..\..\props\shinkou-server.props" />
+  <Import Project="..\..\props\shinkou-connector.props" />
+  <Import Project="..\..\props\shinkou-common.props" />
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>GameBaseCode;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <ForcedIncludeFiles>..\Shims\RuntimeNumber.h;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ResourceCompile>
+      <Culture>0x0804</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>ws2_32.lib;winmm.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="AccountServer.cpp" />
+    <ClCompile Include="AccountServerDlg.cpp" />
+    <ClCompile Include="Global.cpp" />
+    <ClCompile Include="IniFile.cpp" />
+    <ClCompile Include="ListenSocket.cpp" />
+    <ClCompile Include="logfile.cpp" />
+    <ClCompile Include="LoginThread.cpp" />
+    <ClCompile Include="MsgFee.cpp" />
+    <ClCompile Include="MyHeap.cpp" />
+    <ClCompile Include="OnlineTable.cpp" />
+    <ClCompile Include="PointThread.cpp" />
+    <ClCompile Include="RC5_321216.cpp" />
+    <ClCompile Include="StdAfx.cpp" />
+    <ClCompile Include="ThreadBase.cpp" />
+    <ClCompile Include="typedef.cpp" />
+    <ClCompile Include="Account.cpp" />
+    <ClCompile Include="MsgAccount.cpp" />
+    <ClCompile Include="MsgConnect.cpp" />
+    <ClCompile Include="MsgLogin.cpp" />
+    <ClCompile Include="NetMsg.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="AccountServer.h" />
+    <ClInclude Include="AccountServerDlg.h" />
+    <ClInclude Include="AllHeads.h" />
+    <ClInclude Include="EncryptServer.h" />
+    <ClInclude Include="Global.h" />
+    <ClInclude Include="IniFile.h" />
+    <ClInclude Include="ListenSocket.h" />
+    <ClInclude Include="logfile.h" />
+    <ClInclude Include="LoginThread.h" />
+    <ClInclude Include="MsgFee.h" />
+    <ClInclude Include="MyHeap.h" />
+    <ClInclude Include="OnlineTable.h" />
+    <ClInclude Include="PointThread.h" />
+    <ClInclude Include="RC5_321216.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="ServerSocket.h" />
+    <ClInclude Include="ServerSocket.hpp" />
+    <ClInclude Include="StdAfx.h" />
+    <ClInclude Include="T_Index.h" />
+    <ClInclude Include="ThreadBase.h" />
+    <ClInclude Include="Account.h" />
+    <ClInclude Include="Define.h" />
+    <ClInclude Include="MsgAccount.h" />
+    <ClInclude Include="MsgConnect.h" />
+    <ClInclude Include="MsgLogin.h" />
+    <ClInclude Include="NetMsg.h" />
+    <ClInclude Include="typedef.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="AccountServer.rc" />
+    <None Include="res\AccountServer.rc2" />
+    <Image Include="res\AccountServer.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="GameBaseCode\GameBaseCode.vcxproj">
+      <Project>{5BA88575-86AF-4232-AA4A-820A5ECB25D5}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\Common\Common.vcxproj">
+      <Project>{736CAC89-3CCF-440C-B75A-523E3D898CC5}</Project>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32"><Configuration>Debug</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32"><Configuration>Release</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{8F6DFE6C-C067-4F84-898E-81D815BEC8C2}</ProjectGuid>
+    <RootNamespace>NpcKernel</RootNamespace>
+    <ProjectName>NpcKernel</ProjectName>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <Import Project="..\..\..\props\shinkou-server.props" />
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>.;NetWork;..\..\common;..\..\GameBaseCodeMT;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>_LIB;_DDNPC_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="DynaNpcGen.cpp" />
+    <ClCompile Include="GameBlock.cpp" />
+    <ClCompile Include="GameMap.cpp" />
+    <ClCompile Include="GameObj.cpp" />
+    <ClCompile Include="ItemType.cpp" />
+    <ClCompile Include="MapManager.cpp" />
+    <ClCompile Include="NetWork\MsgMagicEffect.cpp" />
+    <ClCompile Include="NetWork\MsgSyndicate.cpp" />
+    <ClCompile Include="Npc.cpp" />
+    <ClCompile Include="NpcGenerator.cpp" />
+    <ClCompile Include="NpcManager.cpp" />
+    <ClCompile Include="NpcType.cpp" />
+    <ClCompile Include="NpcWorld.cpp" />
+    <ClCompile Include="SynManager.cpp" />
+    <ClCompile Include="User.cpp" />
+    <ClCompile Include="UserManager.cpp" />
+    <ClCompile Include="NetWork\MsgAction.cpp" />
+    <ClCompile Include="NetWork\MsgAiNpcInfo.cpp" />
+    <ClCompile Include="NetWork\MsgInteract.cpp" />
+    <ClCompile Include="NetWork\MsgLogin.cpp" />
+    <ClCompile Include="NetWork\MsgNpc.cpp" />
+    <ClCompile Include="NetWork\MsgPlayer.cpp" />
+    <ClCompile Include="NetWork\MsgTalk.cpp" />
+    <ClCompile Include="NetWork\MsgUserAttrib.cpp" />
+    <ClCompile Include="NetWork\MsgWalk.cpp" />
+    <ClCompile Include="NetWork\MsgWalkEx.cpp" />
+    <ClCompile Include="NetWork\NetMsg.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="chn_rc.h" />
+    <ClInclude Include="DynaNpcGen.h" />
+    <ClInclude Include="eng_rc.h" />
+    <ClInclude Include="GameBlock.h" />
+    <ClInclude Include="GameMap.h" />
+    <ClInclude Include="GameObj.h" />
+    <ClInclude Include="I_Role.h" />
+    <ClInclude Include="ItemType.h" />
+    <ClInclude Include="MapManager.h" />
+    <ClInclude Include="NetWork\MsgMagicEffect.h" />
+    <ClInclude Include="NetWork\MsgSyndicate.h" />
+    <ClInclude Include="Npc.h" />
+    <ClInclude Include="NpcGenerator.h" />
+    <ClInclude Include="NpcManager.h" />
+    <ClInclude Include="NpcType.h" />
+    <ClInclude Include="NpcWorld.h" />
+    <ClInclude Include="SynManager.h" />
+    <ClInclude Include="T_SingleMap2.h" />
+    <ClInclude Include="User.h" />
+    <ClInclude Include="UserManager.h" />
+    <ClInclude Include="NetWork\MsgAction.h" />
+    <ClInclude Include="NetWork\MsgAiNpcInfo.h" />
+    <ClInclude Include="NetWork\MsgInteract.h" />
+    <ClInclude Include="NetWork\MsgLogin.h" />
+    <ClInclude Include="NetWork\MsgNpc.h" />
+    <ClInclude Include="NetWork\MsgPlayer.h" />
+    <ClInclude Include="NetWork\MsgTalk.h" />
+    <ClInclude Include="NetWork\MsgUserAttrib.h" />
+    <ClInclude Include="NetWork\MsgWalk.h" />
+    <ClInclude Include="NetWork\MsgWalkEx.h" />
+    <ClInclude Include="NetWork\NetMsg.h" />
+    <ClInclude Include="NetWork\AllMsg.h" />
+    <ClInclude Include="define.h" />
+    <ClInclude Include="I_MapData.h" />
+    <ClInclude Include="I_Shell.h" />
+    <ClInclude Include="NetWork\NetworkDef.h" />
+    <ClInclude Include="protocol.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

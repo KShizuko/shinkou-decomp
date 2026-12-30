@@ -1,0 +1,244 @@
+#if !defined(AFX_ITEMDATA_H__28794933_A926_4C9A_AACF_17D710F5049E__INCLUDED_)
+#define AFX_ITEMDATA_H__28794933_A926_4C9A_AACF_17D710F5049E__INCLUDED_
+
+#if _MSC_VER > 1000
+#pragma once
+#endif
+
+#include "GameObj.h"
+#include "ItemType.h"
+
+const int MAX_INTIMACY		= 255;
+
+enum
+{
+	_SPRITE_ADDITION_PATK = 0,
+	_SPRITE_ADDITION_PDEF = 1,
+	_SPRITE_ADDITION_MATK = 2,
+	_SPRITE_ADDITION_MDEF = 3,
+	_SPRITE_ADDITION_SOUL = 4,
+};
+
+enum ITEMDATA{
+		ITEMDATA_ID_=0,
+		ITEMDATA_TYPE=1,
+		ITEMDATA_OWNERID,
+		ITEMDATA_PLAYERID,
+		ITEMDATA_AMOUNT,
+		ITEMDATA_AMOUNTLIMIT,
+		ITEMDATA_IDENT,
+		ITEMDATA_POSITION,
+		
+		ITEMDATA_GEM1,				
+		ITEMDATA_GEM2,              
+		ITEMDATA_MAGIC1,            
+
+		ITEMDATA_MAGIC2,			ITEMDATA_LUCK = ITEMDATA_MAGIC2,
+		ITEMDATA_MAGIC3,			ITEMDATA_ADDITION = ITEMDATA_MAGIC3,
+		ITEMDATA_DATA,
+	
+		ITEMDATA_WARGHOSTEXP,
+		ITEMDATA_GEMTYPE,
+		ITEMDATA_AVAILABLETIME,
+
+		ITEMDATA_INTIMACY=80,
+
+		ITEMDATA_EXP	= 90,
+		ITEMDATA_ATTRIB	= 91,
+		ITEMDATA_GROWTH	= 92,
+
+		ITEMTYPEDATA_OFFSET=100,
+		ITEMDATA_NAME=101,
+		ITEMDATA_REQ_PROF,
+		ITEMDATA_LEVEL,
+		ITEMDATA_REQ_LEVEL,
+		ITEMDATA_REQ_SEX,
+		ITEMDATA_REQ_FORCE,
+		ITEMDATA_REQ_DEX,
+		ITEMDATA_REQ_HEALTH,
+		ITEMDATA_REQ_SOUL,
+		ITEMDATA_MONOPOLY,
+		ITEMDATA_WEIGHT_,
+		ITEMDATA_PRICE,
+		ITEMDATA_ACTION,
+		ITEMDATA_ATTACK_MAX_,
+		ITEMDATA_ATTACK_MIN_,
+		ITEMDATA_DEFENSE_,
+		ITEMDATA_MAGICATK_MIN_,
+		ITEMDATA_DODGE,
+		ITEMDATA_LIFE,
+		ITEMDATA_MANA,
+		ITEMDATA_AMOUNT_ORIGINAL,
+		ITEMDATA_AMOUNTLIMIT_ORIGINAL,
+		ITEMDATA_IDENT_ORIGINAL,
+		ITEMDATA_GEM1_ORIGINAL,
+		ITEMDATA_GEM2_ORIGINAL,
+		ITEMDATA_MAGIC1_ORIGINAL,
+		ITEMDATA_MAGIC2_ORIGINAL,
+		ITEMDATA_MAGIC3_ORIGINAL,
+		ITEMDATA_MAGICATK_MAX_,
+		ITEMDATA_MAGICDEF_,
+		ITEMDATA_ATKRANGE,
+		ITEMDATA_ATKSPEED,
+		ITEMDATA_HITRATE,
+		ITEMDATA_MONSTERTYPE,
+		ITEMDATA_TARGET,
+
+		ITEMDATA_SPRITE_LEVEL = 200,
+		ITEMDATA_GROWTH_ORIGINAL = 201,
+		ITEMDATA_LEVEXP = 202,
+};
+
+const DWORD	MONOPOLY_MASK				= 0x01;
+const DWORD	STORAGE_MASK				= 0x02;
+const DWORD	DROP_HINT_MASK				= 0x04;
+const DWORD	SELL_HINT_MASK				= 0x08;
+const DWORD	NEVER_DROP_WHEN_DEAD_MASK	= 0x10;
+const DWORD	SELL_DISABLE_MASK			= 0x20;
+
+const int	MAGIC_NONE				= 0;
+const int	GEM_NONE				= 0;
+const int	GEM_HOLE				= 255;
+
+const int	ITEMSORT_INVALID				=	-1;
+const int	ITEMSORT_EXPEND					=	10;
+const int	IETMSORT_FINERY					=	1;
+const int	ITEMSORT_WEAPON1				=	4;
+const int	ITEMSORT_MOUNT					=	6;
+const int	ITEMSORT_OTHER					=	7;
+
+	const int	ITEMSORT_WEAPON2				=	5;
+	const int	ITEMSORT_SHIELD					=	9;
+
+const int	ITEMTYPE_HELMET				=	10000;
+const int	ITEMTYPE_NECKLACE			=	20000;
+const int	ITEMTYPE_ARMOR				=	30000;
+const int	ITEMTYPE_BANGLE				=	40000;
+const int	ITEMTYPE_MANTLE				=	-1;
+const int	ITEMTYPE_SHOES				=	60000;
+
+	const int	ITEMTYPE_RING				=	50000;
+
+const int	ITEMTYPE_INVALID			=	-1;
+
+const int	ITEMTYPE_PHYSIC				=	10000;
+const int	ITEMTYPE_MEDICINE_HP			=	10000;
+const int	ITEMTYPE_MEDICINE_MP			=	11000;
+const int	ITEMTYPE_POISON					=	12000;
+const int	ITEMTYPE_SCROLL				=	20000;
+const int	ITEMTYPE_SCROLL_SPECIAL			=	20000;
+const int	ITEMTYPE_SCROLL_MSKILL			=	21000;
+const int	ITEMTYPE_SCROLL_SSKILL			=	22000;
+const int	ITEMTYPE_SCROLL_BSKILL			=	23000;
+
+const int	ITEMTYPE_NOT_DIRECTUSE		=	40000;
+
+const int	ITEMTYPE_SPECIAL_USE		=	50000;
+
+const int	ITEMTYPE_SPRITE				=	50000;
+const int	ITEMTYPE_SPRITE_PATK		=		50000;
+const int	ITEMTYPE_SPRITE_PDEF		=		51000;
+const int	ITEMTYPE_SPRITE_MATK		=		52000;
+const int	ITEMTYPE_SPRITE_MDEF		=		53000;
+const int	ITEMTYPE_SPRITE_SOUL		=		54000;
+
+const int	ITEMTYPE_SPECIAL			=	60000;
+const int	ITEMTYPE_SPECIAL_VALUABLES		=	60000;
+const int	ITEMTYPE_SPECIAL_UNREPAIRABLE	=	61000;
+
+const int	ITEMTYPE_GEM				=	00000;
+const int	ITEMTYPE_TASKITEM			=	10000;
+const int	ITEMTYPE_ACTIONITEM			=	20000;
+const int	ITEMTYPE_GAMECARD			=	80000;
+
+const int	DWEAPON_BOW					=	00000;
+const int	DWEAPON_CROSSBOW			=	 1000;
+const int	DWEAPON_BLADE				=	10000;
+const int	DWEAPON_AXE					=	20000;
+const int	DWEAPON_HAMMER				=	30000;
+const int	DWEAPON_HOOK				=	40000;
+const int	DWEAPON_STAFF				=	50000;
+const int	DWEAPON_SHOVEL				=	60000;
+const int	DWEAPON_HALBERD				=	70000;
+const int	DWEAPON_FORK				=	80000;
+const int	DWEAPON_SPEAR				=	90000;
+
+const int	MAX_SPRITE_GROWTH		= 500;
+const int	MAX_SOUL_SPRITE_GROWTH	= 200;
+
+const int	ITEMPOSITION_EQUIPBEGIN		= 1;
+const int	ITEMPOSITION_HELMET		= 1;
+const int	ITEMPOSITION_NECKLACE	= 2;
+const int	ITEMPOSITION_ARMOR		= 3;
+const int	ITEMPOSITION_WEAPONR	= 4;
+const int	ITEMPOSITION_WEAPONL	= 5;
+const int	ITEMPOSITION_RINGR		= 6;
+const int	ITEMPOSITION_RINGL		= 7;
+const int	ITEMPOSITION_SHOES		= 8;
+const int	ITEMPOSITION_MOUNT		= 9;
+const int	ITEMPOSITION_SPRITE		= 10;
+const int	ITEMPOSITION_MANTLE		= 11;
+const int	ITEMPOSITION_EQUIPEND		= 12;
+
+const int	ITEMPOSITION_PACK_BEGIN				= 50;
+const int	ITEMPOSITION_BACKPACK			= 50;
+const int	ITEMPOSITION_PACK_END				= 51;
+const int	ITEMPOSITION_PACK_LIMIT			= 70;
+
+const int	ITEMPOSITION_USER_LIMIT	= 199;
+const int	ITEMPOSITION_STORAGE	= 201;
+const int	ITEMPOSITION_TRUNK		= 202;
+const int	ITEMPOSITION_CHEST		= 203;
+const int	ITEMPOSITION_PLAYERTASK	= 204;
+const int	ITEMPOSITION_GROUND		= 254;
+const int	ITEMPOSITION_NONE		= 255;
+
+char	szItemTable[];
+typedef	CGameData<ITEMDATA,szItemTable,szID>		CGameItemData;
+
+#include "T_SingleObjSet2.h"
+#include "T_SingleMap2.h"
+#include "UserTable.h"
+#include "ItemAddition.h"
+
+class IDatabase;
+class IRecord;
+class IRecordset;
+class CItemData : public CGameObj  
+{
+protected:
+	CItemData();
+	virtual ~CItemData();
+
+public:
+	bool	Create			(IRecord* pDefault, const ItemInfoStruct* pInfo, bool bInsert=true, OBJID idNew=ID_NONE);
+	bool	Create			(IRecord* pDefault, OBJID idType, OBJID idUser, int nPosition);
+	bool	Create			(OBJID idItem, IDatabase* pDb);
+	bool	Create			(IRecordset* pRes, IDatabase* pDb);
+	bool	DeleteRecord		();
+	static bool		DeleteItemRecord	(OBJID id, IDatabase* pDb);
+
+public:
+	bool	GetInfo	(ItemInfoStruct* pInfo);
+	bool	SaveInfo		(void);
+
+public:
+	OBJID		GetID()					{ return m_pData->GetKey(); }
+
+	int		GetInt(ITEMDATA idx);
+	LPCTSTR	GetStr(ITEMDATA idx);
+	void	SetInt(ITEMDATA idx, int nData, bool bUpdate = false);
+	void	SetStr(ITEMDATA idx, LPCTSTR szData, int nSize, bool bUpdate = false);
+protected:
+	bool	IsMount()				{ return ((m_pData->GetInt(ITEMDATA_TYPE)%10000000)/100000) == ITEMSORT_MOUNT; }
+	bool	IsSprite()				{ return ((m_pData->GetInt(ITEMDATA_TYPE)%10000000)/100000) == ITEMSORT_EXPEND && ((m_pData->GetInt(ITEMDATA_TYPE)%100000)/10000)*10000 == ITEMTYPE_SPRITE; }
+
+public:
+
+protected:
+	CGameItemData*		m_pData;
+	CItemTypeData*		m_pType;
+
+};
+
+#endif

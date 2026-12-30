@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32"><Configuration>Debug</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32"><Configuration>Release</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{35D4E165-CCA9-43C2-BFA2-7A4795DF0F23}</ProjectGuid>
+    <RootNamespace>Common_tests</RootNamespace>
+    <ProjectName>Common_tests</ProjectName>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Static</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <Import Project="..\..\props\shinkou-server.props" />
+  <Import Project="..\..\props\shinkou-common.props" />
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(VCInstallDir)Auxiliary\VS\UnitTest\include;..\..\src\Common;..\..\src\Shims;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link><AdditionalLibraryDirectories>$(VCInstallDir)Auxiliary\VS\UnitTest\lib\x86;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories></Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="Common_module.cpp" />
+    <ClCompile Include="Array_tests.cpp" />
+    <ClCompile Include="AutoLink_tests.cpp" />
+    <ClCompile Include="AutoLinkSet_tests.cpp" />
+    <ClCompile Include="BaseFunc_tests.cpp" />
+    <ClCompile Include="basetype_tests.cpp" />
+    <ClCompile Include="common_tests.cpp" />
+    <ClCompile Include="GameObjArray_tests.cpp" />
+    <ClCompile Include="GameObjSet_tests.cpp" />
+    <ClCompile Include="Index_tests.cpp" />
+    <ClCompile Include="IniFile_tests.cpp" />
+    <ClCompile Include="logfile_tests.cpp" />
+    <ClCompile Include="MyHeap_tests.cpp" />
+    <ClCompile Include="MyStack_tests.cpp" />
+    <ClCompile Include="NetStringPacker_tests.cpp" />
+    <ClCompile Include="RuntimeClock_tests.cpp" />
+    <ClCompile Include="RuntimeNumber_tests.cpp" />
+    <ClCompile Include="RuntimeStart_tests.cpp" />
+    <ClCompile Include="T_MyQueue_tests.cpp" />
+    <ClCompile Include="T_SafePtr_tests.cpp" />
+    <ClCompile Include="T_SingleMap_tests.cpp" />
+    <ClCompile Include="ThreadBase_tests.cpp" />
+    <ClCompile Include="TickOver_tests.cpp" />
+    <ClCompile Include="TimeOut_tests.cpp" />
+    <ClCompile Include="VarType_tests.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Common_tests.h" />
+    <ClInclude Include="Containers_tests.h" />
+    <ClInclude Include="Define.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Common\Common.vcxproj">
+      <Project>{736CAC89-3CCF-440C-B75A-523E3D898CC5}</Project>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

@@ -1,0 +1,527 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{A1B2C3D4-0007-4000-8000-000000000007}</ProjectGuid>
+    <RootNamespace>clientlib</RootNamespace>
+    <Keyword>MFCProj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Debug'">true</UseDebugLibraries>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Release'">false</UseDebugLibraries>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <Import Project="..\props\shinkou.props" />
+  <PropertyGroup>
+    <TargetName>clientlib</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <ExceptionHandling>Async</ExceptionHandling>
+      <AdditionalIncludeDirectories>$(ProjectDir)MyShell;$(ProjectDir)3DBaseCode;$(ProjectDir)3dgamemap;$(ProjectDir)3drole;$(ProjectDir)3drole\Network;$(ShinkouRoot)src\C3_CORE_DLL\include;$(ShinkouRoot)src\NDSound;$(ShinkouRoot)src\DataModule;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="3drole\Network\NetMsg.cpp" />
+    <ClCompile Include="3drole\Network\MsgAction.cpp" />
+    <ClCompile Include="3drole\Network\MsgTalk.cpp" />
+    <ClCompile Include="3drole\Network\MsgInteract.cpp" />
+    <ClCompile Include="3drole\Network\MsgWalk.cpp" />
+    <ClCompile Include="3drole\Network\MsgMapItem.cpp" />
+    <ClCompile Include="3drole\Network\MsgName.cpp" />
+    <ClCompile Include="3drole\Network\MsgSyndicate.cpp" />
+    <ClCompile Include="3drole\Network\MsgNpcInfo.cpp" />
+    <ClCompile Include="3drole\Network\MsgNpc.cpp" />
+    <ClCompile Include="3drole\Network\MsgItem.cpp" />
+    <ClCompile Include="3drole\Network\MsgPackage.cpp" />
+    <ClCompile Include="3drole\Network\MsgGemEmbed.cpp" />
+    <ClCompile Include="3drole\MsgDataArray.cpp" />
+    <ClCompile Include="3drole\Network\MsgFuse.cpp" />
+    <ClCompile Include="3drole\Network\MsgDice.cpp" />
+    <ClCompile Include="3drole\Network\MsgFriend.cpp" />
+    <ClCompile Include="3drole\Network\MsgTeam.cpp" />
+    <ClCompile Include="3drole\Network\MsgBoard.cpp" />
+    <ClCompile Include="3drole\Network\MsgTaskDialog.cpp" />
+    <ClCompile Include="3drole\Network\MsgFriendInfo.cpp" />
+    <ClCompile Include="3drole\Network\MsgTime.cpp" />
+    <ClCompile Include="3drole\MsgPetInfo.cpp" />
+    <ClCompile Include="3drole\Network\MsgSynMemberInfo.cpp" />
+    <ClCompile Include="3drole\Network\MsgMapInfo.cpp" />
+    <ClCompile Include="3drole\Network\MsgNpcInfoEX.cpp" />
+    <ClCompile Include="3drole\MsgItemInfoEx.cpp" />
+    <ClCompile Include="3drole\Network\MsgSyndicateAttributeInfo.cpp" />
+    <ClCompile Include="3drole\Network\MsgMagicInfo.cpp" />
+    <ClCompile Include="3drole\Network\MsgMagicEffect.cpp" />
+    <ClCompile Include="3drole\Network\MsgFlushExp.cpp" />
+    <ClCompile Include="3drole\Network\MsgWeather.cpp" />
+    <ClCompile Include="3drole\Network\MsgTeamMember.cpp" />
+    <ClCompile Include="3drole\Network\MsgConnect.cpp" />
+    <ClCompile Include="3drole\MsgWalkEx.cpp" />
+    <ClCompile Include="3drole\Network\MsgAccount.cpp" />
+    <ClCompile Include="3drole\Network\MsgWeaponSkill.cpp" />
+    <ClCompile Include="3drole\Network\MsgTrade.cpp" />
+    <ClCompile Include="3drole\Network\MsgUserAttrib.cpp" />
+    <ClCompile Include="3drole\Network\MsgItemInfo.cpp" />
+    <ClCompile Include="3drole\Network\MsgPlayer.cpp" />
+    <ClCompile Include="3drole\Network\MsgLogin.cpp" />
+    <ClCompile Include="3drole\Network\MsgAllot.cpp" />
+    <ClCompile Include="3drole\FDword.cpp" />
+    <ClCompile Include="3drole\ZoomNum.cpp" />
+    <ClCompile Include="3drole\FloatingStr.cpp" />
+    <ClCompile Include="3drole\ImgNumCounter.cpp" />
+    <ClCompile Include="3drole\HeroFriend.cpp" />
+    <ClCompile Include="3drole\HeroTeam.cpp" />
+    <ClCompile Include="3drole\ShopData.cpp" />
+    <ClCompile Include="3drole\ItemData.cpp" />
+    <ClCompile Include="3drole\NetCmd.cpp" />
+    <ClCompile Include="3drole\HeroSyndicate.cpp" />
+    <ClCompile Include="3drole\GamePlayerSet.cpp" />
+    <ClCompile Include="3drole\RoleAction.cpp" />
+    <ClCompile Include="3drole\Professional.cpp" />
+    <ClCompile Include="3drole\Bulletin.cpp" />
+    <ClCompile Include="3drole\WeaponSkill.cpp" />
+    <ClCompile Include="3drole\Magic.cpp" />
+    <ClCompile Include="3drole\MagicData.cpp" />
+    <ClCompile Include="3drole\Trade.cpp" />
+    <ClCompile Include="3drole\Dummy.cpp" />
+    <ClCompile Include="3drole\HeroWeaponSkill.cpp" />
+    <ClCompile Include="3drole\HeroItem.cpp" />
+    <ClCompile Include="3drole\Pet.cpp" />
+    <ClCompile Include="3drole\Hero.cpp">
+      <PreprocessorDefinitions>_ANALYSIS_ON;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\SkyRose.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\Rose.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\PatternRose.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3drole\3DSimpleRole.cpp" />
+    <ClCompile Include="3DBaseCode\Physics.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\3DMapSimpleObj.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\MagicEffectArrow.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\TerrainEffectManager.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\TerrainObjManager.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\MapItemManager.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\2DMapRegion.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\StringInfoView.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\AniInfoView.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\2DMapPuzzleObj.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\MagicEffect.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\SurfaceLayer.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\3DMagicMapItem.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\3DMapItem.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\2DMapSceneObj.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\SceneLayer.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\3DGameMap.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;_ANALYSIS_ON;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\MapManager.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\MapInfo.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\AStar.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3DBaseCode\MagicItem.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3DBaseCode\SynStone.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3DBaseCode\3DTaskNpc.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3DBaseCode\BoothNpc.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3DBaseCode\3DTarget.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3DBaseCode\DiceView.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3DBaseCode\3DStatuary.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3DBaseCode\3DRolePart.cpp" />
+    <ClCompile Include="3DBaseCode\3DRole.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;_ANALYSIS_ON;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3DBaseCode\3DRoleData.cpp" />
+    <ClCompile Include="3DBaseCode\ND_Bitmap.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;_ANALYSIS_ON;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3DBaseCode\Ani.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3DBaseCode\GameDataSet.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;_ANALYSIS_ON;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3DBaseCode\3DEffect.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;_ANALYSIS_ON;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3DBaseCode\Game3DEffectEx.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3drole\Network\MsgUserInfo.cpp" />
+    <ClCompile Include="3drole\Network\MsgTick.cpp" />
+    <ClCompile Include="3drole\TerrainNpcView.cpp" />
+    <ClCompile Include="3drole\GameMain.cpp" />
+    <ClCompile Include="MyShell\MyButton.cpp" />
+    <ClCompile Include="MyShell\MyCheck.cpp" />
+    <ClCompile Include="MyShell\MyScrollButton.cpp" />
+    <ClCompile Include="MyShell\MyCombo.cpp" />
+    <ClCompile Include="MyShell\MyEdit.cpp" />
+    <ClCompile Include="MyShell\MyGrid.cpp" />
+    <ClCompile Include="MyShell\MyImage.cpp" />
+    <ClCompile Include="MyShell\MyList.cpp" />
+    <ClCompile Include="MyShell\MyProgress.cpp" />
+    <ClCompile Include="MyShell\MySlider.cpp" />
+    <ClCompile Include="MyShell\MyStatic.cpp" />
+    <ClCompile Include="3DBaseCode\BaseFunc.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;_ANALYSIS_ON;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="MyShell\TestStatic.cpp" />
+    <ClCompile Include="MyShell\shinkou_runtime.cpp" />
+    <ClCompile Include="MyShell\WebBrowser.cpp" />
+    <ClCompile Include="MyShell\DlgLogo.cpp" />
+    <ClCompile Include="MyShell\DlgDiceList.cpp" />
+    <ClCompile Include="MyShell\DlgMipmap.cpp" />
+    <ClCompile Include="MyShell\DlgPk.cpp" />
+    <ClCompile Include="MyShell\DlgProgress.cpp" />
+    <ClCompile Include="MyShell\DlgProIntro.cpp" />
+    <ClCompile Include="MyShell\DlgGemRepair.cpp" />
+    <ClCompile Include="MyShell\DlgMountDye.cpp" />
+    <ClCompile Include="MyShell\DlgSkill.cpp" />
+    <ClCompile Include="MyShell\DlgSetup_Graph.cpp" />
+    <ClCompile Include="MyShell\DlgSetup_Music.cpp" />
+    <ClCompile Include="MyShell\DlgHawk.cpp" />
+    <ClCompile Include="MyShell\DlgOther.cpp" />
+    <ClCompile Include="MyShell\MenuGroup.cpp" />
+    <ClCompile Include="MyShell\DlgTitleBar.cpp" />
+    <ClCompile Include="MyShell\DlgBag.cpp" />
+    <ClCompile Include="MyShell\MenuTalk.cpp" />
+    <ClCompile Include="MyShell\DlgEmblemBuy.cpp" />
+    <ClCompile Include="MyShell\DlgMsg.cpp" />
+    <ClCompile Include="MyShell\DlgMsgSend.cpp" />
+    <ClCompile Include="MyShell\DlgLay.cpp" />
+    <ClCompile Include="MyShell\DlgHelp.cpp" />
+    <ClCompile Include="MyShell\DlgInsHelp.cpp" />
+    <ClCompile Include="MyShell\DlgEnmState.cpp" />
+    <ClCompile Include="MyShell\DlgEnemy.cpp" />
+    <ClCompile Include="MyShell\DlgMpcGoods.cpp" />
+    <ClCompile Include="MyShell\DlgMsgReceive.cpp" />
+    <ClCompile Include="MyShell\DlgNpcBuy.cpp" />
+    <ClCompile Include="MyShell\DlgFriend.cpp" />
+    <ClCompile Include="MyShell\DlgEffigy.cpp" />
+    <ClCompile Include="MyShell\DlgIdentify.cpp" />
+    <ClCompile Include="MyShell\DlgImprove.cpp" />
+    <ClCompile Include="MyShell\DlgNpcFace.cpp" />
+    <ClCompile Include="MyShell\DlgDepot.cpp" />
+    <ClCompile Include="MyShell\DlgMagic.cpp" />
+    <ClCompile Include="MyShell\DlgGroup.cpp" />
+    <ClCompile Include="MyShell\DlgKongfu.cpp" />
+    <ClCompile Include="MyShell\DlgLevWord.cpp" />
+    <ClCompile Include="MyShell\DlgEmbed.cpp" />
+    <ClCompile Include="MyShell\DlgHotkey.cpp" />
+    <ClCompile Include="MyShell\DlgTrade.cpp" />
+    <ClCompile Include="MyShell\DlgLog.cpp" />
+    <ClCompile Include="3drole\Network\MsgRegister.cpp" />
+    <ClCompile Include="MyShell\DlgRoleCreate.cpp" />
+    <ClCompile Include="MyShell\DlgQuery_Medal.cpp" />
+    <ClCompile Include="MyShell\DlgNpcEquip.cpp" />
+    <ClCompile Include="MyShell\DlgQuest.cpp" />
+    <ClCompile Include="MyShell\DlgSetup.cpp" />
+    <ClCompile Include="MyShell\DlgTask.cpp" />
+    <ClCompile Include="MyShell\DlgXp.cpp" />
+    <ClCompile Include="MyShell\DlgQuery_Attr.cpp" />
+    <ClCompile Include="MyShell\DlgQuery_Role.cpp" />
+    <ClCompile Include="MyShell\DlgQuery_Head.cpp" />
+    <ClCompile Include="MyShell\DlgQuery_Title.cpp" />
+    <ClCompile Include="MyShell\DlgChat.cpp" />
+    <ClCompile Include="MyShell\DlgConfirm.cpp" />
+    <ClCompile Include="MyShell\DlgDice.cpp" />
+    <ClCompile Include="MyShell\DlgTalk.cpp" />
+    <ClCompile Include="MyShell\DlgMpcBooth.cpp" />
+    <ClCompile Include="MyShell\DlgContact.cpp" />
+    <ClCompile Include="MyShell\DlgContactFriend.cpp" />
+    <ClCompile Include="MyShell\DlgContactKnightage.cpp" />
+    <ClCompile Include="MyShell\DlgContactKnightageArmy.cpp" />
+    <ClCompile Include="MyShell\DlgContactKnightageBasic.cpp" />
+    <ClCompile Include="MyShell\DlgContactKnightageConnect.cpp" />
+    <ClCompile Include="MyShell\DlgContactKnightageFunction.cpp" />
+    <ClCompile Include="MyShell\DlgContactKnightageMember.cpp" />
+    <ClCompile Include="MyShell\DlgContactKnightageSub.cpp" />
+    <ClCompile Include="MyShell\DlgContactTeacher.cpp" />
+    <ClCompile Include="MyShell\DlgQGood.cpp" />
+    <ClCompile Include="3DBaseCode\GameInput.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="MyShell\DlgLogin.cpp" />
+    <ClCompile Include="MyShell\DlgQuery.cpp" />
+    <ClCompile Include="MyShell\DlgMain.cpp" />
+    <ClCompile Include="MyShell\MyShellDlg.cpp" />
+    <ClCompile Include="MyShell\BkWnd.cpp" />
+    <ClCompile Include="3drole\RC5_321216.cpp" />
+    <ClCompile Include="3DBaseCode\StrRes.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3DBaseCode\MyTimer.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3drole\Bank.cpp" />
+    <ClCompile Include="3drole\Register.cpp" />
+    <ClCompile Include="3drole\Entrance.cpp" />
+    <ClCompile Include="3DBaseCode\TxtMsgSet.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3DBaseCode\NetStringPacker.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3drole\Package.cpp" />
+    <ClCompile Include="3drole\XpCounterDown.cpp" />
+    <ClCompile Include="3drole\TaskDialog.cpp" />
+    <ClCompile Include="3drole\Check.cpp" />
+    <ClCompile Include="3drole\Booth.cpp" />
+    <ClCompile Include="3drole\BoothManager.cpp" />
+    <ClCompile Include="3drole\Shop.cpp" />
+    <ClCompile Include="3drole\Friend.cpp" />
+    <ClCompile Include="3drole\Enemy.cpp" />
+    <ClCompile Include="3drole\ImageString.cpp" />
+    <ClCompile Include="3drole\Team.cpp" />
+    <ClCompile Include="3drole\DiceManager.cpp" />
+    <ClCompile Include="3drole\AniEffect.cpp" />
+    <ClCompile Include="3DBaseCode\AlphaMask.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\MapLayer.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\2DMapObj.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\3DMapObj.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\InfoViewManager.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\MagicEffectManager.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\Path.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\SkyLayer.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\FloorLayer.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\2DMapTerrainObj.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\TerrainLayer.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\3DMapEffect.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\Radar.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3drole\Item.cpp" />
+    <ClCompile Include="3dgamemap\InteractiveLayer.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3drole\HeroBank.cpp" />
+    <ClCompile Include="3drole\HeroEnemy.cpp" />
+    <ClCompile Include="3drole\HeroPackage.cpp" />
+    <ClCompile Include="3drole\HeroTask.cpp" />
+    <ClCompile Include="3drole\HeroTrade.cpp" />
+    <ClCompile Include="3dgamemap\Weather.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3drole\HeroMagic.cpp" />
+    <ClCompile Include="3drole\Role.cpp" />
+    <ClCompile Include="3drole\Player.cpp" />
+    <ClCompile Include="3drole\GameMsg.cpp">
+      <PreprocessorDefinitions>_ANALYSIS_ON;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3DBaseCode\3DSimpleObj.cpp" />
+    <ClCompile Include="3drole\EncryptData.cpp" />
+    <ClCompile Include="3dgamemap\PuzzleBmp.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3DBaseCode\3DWeapon.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3DBaseCode\3DArmor.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3DBaseCode\3DMantle.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3DBaseCode\3DMount.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3DBaseCode\3DArmet.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3DBaseCode\IRoleView.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\IInfoView.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3drole\HeroDummy.cpp" />
+    <ClCompile Include="3drole\SayHello.cpp" />
+    <ClCompile Include="3drole\RoleInfo.cpp" />
+    <ClCompile Include="3dgamemap\Cloud.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\FireBug.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\AirBubble.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\MapSound.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;_ARHUN_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\2DMapCoverObj.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\Layer.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="3dgamemap\2DMapTerrainObjPart.cpp">
+      <PreprocessorDefinitions>SHINKOU_KEEP_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <UndefinePreprocessorDefinitions Condition="'$(Configuration)'=='Release'">NDEBUG;%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+    </ClCompile>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

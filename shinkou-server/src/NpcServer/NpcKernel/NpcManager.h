@@ -1,0 +1,63 @@
+#if !defined(AFX_NPCMANAGER_H__6F4AFF3F_CAF1_499D_A8AD_643256ACD1AB__INCLUDED_)
+#define AFX_NPCMANAGER_H__6F4AFF3F_CAF1_499D_A8AD_643256ACD1AB__INCLUDED_
+
+#if _MSC_VER > 1000
+#pragma once
+#endif
+
+#include "define.h"
+#include "npc.h"
+#include "GameObjSet.h"
+#include "NpcGenerator.h"
+#include "T_SingleMap.h"
+#include "T_MyQueue.h"
+
+const int	MAXNPC_PER_ONTIMER			= 20;
+
+typedef	IGameObjSet<INpc>	INpcSet;
+typedef	CGameObjSet<INpc>	CNpcSet;
+typedef	CSingleMap<INpc>	INpcBigSet;
+typedef	CSingleMap<INpc>	CNpcBigSet;
+
+typedef	IGameObjSet<CNpcGenerator>	INpcGenSet;
+typedef	CGameObjSet<CNpcGenerator>	CNpcGenSet;
+
+typedef	IGameObjSet<CNpcType>	INpcTypeSet;
+typedef	CGameObjSet<CNpcType>	CNpcTypeSet;
+
+struct NpcInfoStruct;
+class CNpcManager
+{
+public:
+	CNpcManager();
+	virtual ~CNpcManager();
+	bool			Create();
+	virtual ULONG	Release()		{ delete this; return 0; }
+
+	INpc*		QueryNpc(OBJID id)	{ return QuerySet()->GetObj(id); }
+	INpcBigSet*	QuerySet()			{ CHECKF(m_pNpcSet); return m_pNpcSet; }
+	INpcGenSet*	QueryGenSet()		{ CHECKF(m_pNpcGenSet); return m_pNpcGenSet; }
+	INpcTypeSet*	QueryNpcTypeSet()		{ CHECKF(m_pNpcTypeSet); return m_pNpcTypeSet; }
+	typedef	CMyQueue<OBJID>	NPCID_RECYCLE;
+	NPCID_RECYCLE*	QueryRecycle()	{ return &m_setRecycle; }
+
+public:
+	void OnTimer(DWORD nCurr);
+	int	CountActiveNpc();
+
+public:
+	OBJID	SpawnNewNpcID();
+
+protected:
+	INpcBigSet*	m_pNpcSet;
+	INpcGenSet*	m_pNpcGenSet;
+	INpcTypeSet*	m_pNpcTypeSet;
+
+private:
+	OBJID		m_idLastNewNpc;
+	int			m_idxCurrGen;
+	int			m_nStep;
+	CMyQueue<OBJID>	m_setRecycle;
+};
+
+#endif

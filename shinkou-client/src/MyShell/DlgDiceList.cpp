@@ -1,0 +1,86 @@
+#include "stdafx.h"
+#include "myshell.h"
+#include "DlgDiceList.h"
+
+#include "Hero.h"
+
+#ifdef _DEBUG
+#define new DEBUG_NEW
+#undef THIS_FILE
+static char THIS_FILE[] = __FILE__;
+#endif
+
+CDlgDiceList::CDlgDiceList(CWnd* pParent )
+	: CDialog(CDlgDiceList::IDD, pParent)
+{
+	m_bShow = false ;
+	m_Pnt = CPoint ( 0, 0 ) ;
+}
+
+
+void CDlgDiceList::DoDataExchange(CDataExchange* pDX)
+{
+ 	CDialog::DoDataExchange(pDX);
+ 	DDX_Control(pDX, IDC_DICELIST_LIST, m_DiceListList);
+}
+
+
+BEGIN_MESSAGE_MAP(CDlgDiceList, CDialog)
+	ON_WM_CTLCOLOR()
+	ON_WM_MOVE()
+END_MESSAGE_MAP()
+
+LRESULT CDlgDiceList::WindowProc(UINT message, WPARAM wParam, LPARAM lParam)
+{
+	if ( message == WM_SHOWWINDOW )
+		m_bShow = wParam ;
+	else if ( message == WM_COMMAND )
+		if ( wParam == 1 || wParam == 2 )
+			return true ;
+
+	return CDialog::WindowProc(message, wParam, lParam);
+}
+
+HBRUSH CDlgDiceList::OnCtlColor(CDC* pDC, CWnd* pWnd, UINT nCtlColor)
+{
+	pDC->SetBkMode ( TRANSPARENT ) ;
+
+	return g_StockBrush ;
+}
+
+BOOL CDlgDiceList::OnInitDialog()
+{
+	CDialog::OnInitDialog();
+
+	CRect rect ;
+	CDlgDiceList::GetWindowRect ( rect ) ;
+
+	m_DiceListList.Init ( rect.left, rect.top, NULL, SIMPLE_LIST ) ;
+	m_DiceListList.SetFontColor ( 0xffff00 ) ;
+
+	return TRUE;
+}
+
+void CDlgDiceList::OnMove(int x, int y)
+{
+	CDialog::OnMove(x, y);
+
+	m_Pnt.x = x ;
+	m_Pnt.y = y ;
+}
+
+void CDlgDiceList::SetDiceList()
+{
+	m_DiceListList.ResetContent () ;
+	int nAmount = g_objHero.m_objDiceManager.GetPlayerListAmount () ;
+	for ( int i = 0; i < nAmount; i++ )
+	{
+		DicePlayer* pDicePlayer = g_objHero.m_objDiceManager.GetPlayerListByIndex ( i ) ;
+		if ( pDicePlayer )
+		{
+			char strText[32] ;
+			sprintf ( strText, "%s  %d", pDicePlayer->szName, pDicePlayer->dwBonus ) ;
+			m_DiceListList.AddString ( strText ) ;
+		}
+	}
+}

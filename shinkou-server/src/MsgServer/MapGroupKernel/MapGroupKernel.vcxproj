@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32"><Configuration>Debug</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32"><Configuration>Release</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{260E6079-96EA-4169-9032-B7AA2020B818}</ProjectGuid>
+    <RootNamespace>MapGroupKernel</RootNamespace>
+    <ProjectName>MapGroupKernel</ProjectName>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <Import Project="..\..\..\props\shinkou-server.props" />
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>.;NetWork;..\..\GameBaseCodeMT;..\..\common;..\..\comm;..\share;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)'=='Release'">
+    <ClCompile>
+      <PreprocessorDefinitions>MAPGROUP_KERNEL;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)'=='Debug'">
+    <ClCompile>
+      <PreprocessorDefinitions>MAPGROUP_KERNEL;_LIB;NO_ZLONG_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="AINpc.cpp" />
+    <ClCompile Include="BattleSystem.cpp" />
+    <ClCompile Include="BetOutside.cpp" />
+    <ClCompile Include="Booth.cpp" />
+    <ClCompile Include="DropRule.cpp" />
+    <ClCompile Include="DropRuleGroup.cpp" />
+    <ClCompile Include="DropRuleMap.cpp" />
+    <ClCompile Include="Enemy.cpp" />
+    <ClCompile Include="EventPack.cpp" />
+    <ClCompile Include="Friend.cpp" />
+    <ClCompile Include="FriendData.cpp" />
+    <ClCompile Include="GameAction.cpp" />
+    <ClCompile Include="GameObj.cpp" />
+    <ClCompile Include="LeaveWord.cpp" />
+    <ClCompile Include="MapGroup.cpp" />
+    <ClCompile Include="MapGroupKernel.cpp" />
+    <ClCompile Include="MapTrap.cpp" />
+    <ClCompile Include="NpcManager.cpp" />
+    <ClCompile Include="NpcScene.cpp" />
+    <ClCompile Include="NpcTable.cpp" />
+    <ClCompile Include="Package.cpp" />
+    <ClCompile Include="PoliceWanted.cpp" />
+    <ClCompile Include="Role.cpp" />
+    <ClCompile Include="RoleManager.cpp" />
+    <ClCompile Include="SquareDeal.cpp" />
+    <ClCompile Include="Team.cpp" />
+    <ClCompile Include="Transformation.cpp" />
+    <ClCompile Include="Tutor.cpp" />
+    <ClCompile Include="TutorData.cpp" />
+    <ClCompile Include="UserManager.cpp" />
+    <ClCompile Include="UserPackage.cpp" />
+    <ClCompile Include="WantedList.cpp" />
+    <ClCompile Include="Weather.cpp" />
+    <ClCompile Include="WeatherRegion.cpp" />
+    <ClCompile Include="User.cpp" />
+    <ClCompile Include="User_Item.cpp" />
+    <ClCompile Include="User_Task.cpp" />
+    <ClCompile Include="UserData.cpp" />
+    <ClCompile Include="UserTeam.cpp" />
+    <ClCompile Include="UserWeaponSkill.cpp" />
+    <ClCompile Include="GameBlock.cpp" />
+    <ClCompile Include="GameMap.cpp" />
+    <ClCompile Include="MapItem.cpp" />
+    <ClCompile Include="MapManager.cpp" />
+    <ClCompile Include="Npc.cpp" />
+    <ClCompile Include="NpcLink.cpp" />
+    <ClCompile Include="NpcShop.cpp" />
+    <ClCompile Include="NpcStorage.cpp" />
+    <ClCompile Include="NpcTask.cpp" />
+    <ClCompile Include="SynAttr.cpp" />
+    <ClCompile Include="Syndicate.cpp" />
+    <ClCompile Include="SynManager.cpp" />
+    <ClCompile Include="Magic.cpp" />
+    <ClCompile Include="Magic_Process.cpp" />
+    <ClCompile Include="MagicData.cpp" />
+    <ClCompile Include="MagicType.cpp" />
+    <ClCompile Include="StatusMore.cpp" />
+    <ClCompile Include="StatusOnce.cpp" />
+    <ClCompile Include="Item.cpp" />
+    <ClCompile Include="ItemData.cpp" />
+    <ClCompile Include="ItemType.cpp" />
+    <ClCompile Include="TaskDetail.cpp" />
+    <ClCompile Include="TaskDetailData.cpp" />
+    <ClCompile Include="Network\MsgAction.cpp" />
+    <ClCompile Include="Network\MsgAiNpcInfo.cpp" />
+    <ClCompile Include="Network\MsgAllot.cpp" />
+    <ClCompile Include="Network\MsgBetOutside.cpp" />
+    <ClCompile Include="Network\MsgCallPetInfo.cpp" />
+    <ClCompile Include="Network\MsgDataArray.cpp" />
+    <ClCompile Include="Network\MsgDialog.cpp" />
+    <ClCompile Include="Network\MsgFlushExp.cpp" />
+    <ClCompile Include="Network\MsgFriend.cpp" />
+    <ClCompile Include="Network\MsgFriendInfo.cpp" />
+    <ClCompile Include="Network\MsgGemEmbed.cpp" />
+    <ClCompile Include="Network\MsgInteract.cpp" />
+    <ClCompile Include="Network\MsgItem.cpp" />
+    <ClCompile Include="Network\MsgItemInfo.cpp" />
+    <ClCompile Include="Network\MsgItemInfoEx.cpp" />
+    <ClCompile Include="Network\MsgMagicEffect.cpp" />
+    <ClCompile Include="Network\MsgMagicInfo.cpp" />
+    <ClCompile Include="Network\MsgMapInfo.cpp" />
+    <ClCompile Include="Network\MsgMapItem.cpp" />
+    <ClCompile Include="Network\MsgMessageBoard.cpp" />
+    <ClCompile Include="Network\MsgName.cpp" />
+    <ClCompile Include="Network\MsgNpc.cpp" />
+    <ClCompile Include="Network\MsgNpcInfo.cpp" />
+    <ClCompile Include="Network\MsgNpcInfoEx.cpp" />
+    <ClCompile Include="Network\MsgPackage.cpp" />
+    <ClCompile Include="Network\MsgPlayer.cpp" />
+    <ClCompile Include="Network\MsgSynAttrInfo.cpp" />
+    <ClCompile Include="Network\MsgSyndicate.cpp" />
+    <ClCompile Include="Network\MsgSynMemberInfo.cpp" />
+    <ClCompile Include="Network\MsgTalk.cpp" />
+    <ClCompile Include="Network\MsgTeam.cpp" />
+    <ClCompile Include="Network\MsgTeamMember.cpp" />
+    <ClCompile Include="Network\MsgTick.cpp" />
+    <ClCompile Include="Network\MsgTrade.cpp" />
+    <ClCompile Include="Network\MsgUserAttrib.cpp" />
+    <ClCompile Include="Network\MsgUserInfo.cpp" />
+    <ClCompile Include="Network\MsgWalk.cpp" />
+    <ClCompile Include="Network\MsgWalkEx.cpp" />
+    <ClCompile Include="Network\MsgWeaponSkill.cpp" />
+    <ClCompile Include="Network\MsgWeather.cpp" />
+    <ClCompile Include="Network\NetMsg.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="User.h" />
+    <ClInclude Include="UserData.h" />
+    <ClInclude Include="UserTable.h" />
+    <ClInclude Include="UserWeaponSkill.h" />
+    <ClInclude Include="GameBlock.h" />
+    <ClInclude Include="GameMap.h" />
+    <ClInclude Include="MapItem.h" />
+    <ClInclude Include="MapManager.h" />
+    <ClInclude Include="Npc.h" />
+    <ClInclude Include="NpcLink.h" />
+    <ClInclude Include="NpcShop.h" />
+    <ClInclude Include="NpcStorage.h" />
+    <ClInclude Include="NpcTask.h" />
+    <ClInclude Include="SynAttr.h" />
+    <ClInclude Include="Syndicate.h" />
+    <ClInclude Include="SynManager.h" />
+    <ClInclude Include="Magic.h" />
+    <ClInclude Include="MagicData.h" />
+    <ClInclude Include="MagicType.h" />
+    <ClInclude Include="StatusMore.h" />
+    <ClInclude Include="StatusOnce.h" />
+    <ClInclude Include="Item.h" />
+    <ClInclude Include="ItemAddition.h" />
+    <ClInclude Include="ItemData.h" />
+    <ClInclude Include="ItemType.h" />
+    <ClInclude Include="TaskDetail.h" />
+    <ClInclude Include="TaskDetailData.h" />
+    <ClInclude Include="Network\MsgAction.h" />
+    <ClInclude Include="Network\MsgAiNpcInfo.h" />
+    <ClInclude Include="Network\MsgAllot.h" />
+    <ClInclude Include="Network\MsgBetOutside.h" />
+    <ClInclude Include="Network\MsgCallPetInfo.h" />
+    <ClInclude Include="Network\MsgDataArray.h" />
+    <ClInclude Include="Network\MsgDialog.h" />
+    <ClInclude Include="Network\MsgFlushExp.h" />
+    <ClInclude Include="Network\MsgFriend.h" />
+    <ClInclude Include="Network\MsgFriendInfo.h" />
+    <ClInclude Include="Network\MsgGemEmbed.h" />
+    <ClInclude Include="Network\MsgInteract.h" />
+    <ClInclude Include="Network\MsgItem.h" />
+    <ClInclude Include="Network\MsgItemInfo.h" />
+    <ClInclude Include="Network\MsgItemInfoEx.h" />
+    <ClInclude Include="Network\MsgMagicEffect.h" />
+    <ClInclude Include="Network\MsgMagicInfo.h" />
+    <ClInclude Include="Network\MsgMapInfo.h" />
+    <ClInclude Include="Network\MsgMapItem.h" />
+    <ClInclude Include="Network\MsgMessageBoard.h" />
+    <ClInclude Include="Network\MsgName.h" />
+    <ClInclude Include="Network\MsgNpc.h" />
+    <ClInclude Include="Network\MsgNpcInfo.h" />
+    <ClInclude Include="Network\MsgNpcInfoEx.h" />
+    <ClInclude Include="Network\MsgPackage.h" />
+    <ClInclude Include="Network\MsgPlayer.h" />
+    <ClInclude Include="Network\MsgSynAttrInfo.h" />
+    <ClInclude Include="Network\MsgSyndicate.h" />
+    <ClInclude Include="Network\MsgSynMemberInfo.h" />
+    <ClInclude Include="Network\MsgTalk.h" />
+    <ClInclude Include="Network\MsgTeam.h" />
+    <ClInclude Include="Network\MsgTeamMember.h" />
+    <ClInclude Include="Network\MsgTick.h" />
+    <ClInclude Include="Network\MsgTrade.h" />
+    <ClInclude Include="Network\MsgUserAttrib.h" />
+    <ClInclude Include="Network\MsgUserInfo.h" />
+    <ClInclude Include="Network\MsgWalk.h" />
+    <ClInclude Include="Network\MsgWalkEx.h" />
+    <ClInclude Include="Network\MsgWeaponSkill.h" />
+    <ClInclude Include="Network\MsgWeather.h" />
+    <ClInclude Include="AINpc.h" />
+    <ClInclude Include="BattleSystem.h" />
+    <ClInclude Include="BetOutside.h" />
+    <ClInclude Include="Booth.h" />
+    <ClInclude Include="DeadLoop.h" />
+    <ClInclude Include="DropRule.h" />
+    <ClInclude Include="DropRuleGroup.h" />
+    <ClInclude Include="DropRuleMap.h" />
+    <ClInclude Include="Enemy.h" />
+    <ClInclude Include="EventPack.h" />
+    <ClInclude Include="Friend.h" />
+    <ClInclude Include="FriendData.h" />
+    <ClInclude Include="GameAction.h" />
+    <ClInclude Include="GameObj.h" />
+    <ClInclude Include="I_Role.h" />
+    <ClInclude Include="LeaveWord.h" />
+    <ClInclude Include="MapGroup.h" />
+    <ClInclude Include="MapGroupKernel.h" />
+    <ClInclude Include="MapTrap.h" />
+    <ClInclude Include="MultiObjSet.h" />
+    <ClInclude Include="Network\NetMsg.h" />
+    <ClInclude Include="NpcManager.h" />
+    <ClInclude Include="NpcScene.h" />
+    <ClInclude Include="NpcTable.h" />
+    <ClInclude Include="Package.h" />
+    <ClInclude Include="PoliceWanted.h" />
+    <ClInclude Include="Role.h" />
+    <ClInclude Include="RoleManager.h" />
+    <ClInclude Include="SingleMap64.h" />
+    <ClInclude Include="SquareDeal.h" />
+    <ClInclude Include="T_SingleMap2.h" />
+    <ClInclude Include="T_SingleObjSet2.h" />
+    <ClInclude Include="Team.h" />
+    <ClInclude Include="Transformation.h" />
+    <ClInclude Include="Tutor.h" />
+    <ClInclude Include="TutorData.h" />
+    <ClInclude Include="UserManager.h" />
+    <ClInclude Include="UserPackage.h" />
+    <ClInclude Include="WantedList.h" />
+    <ClInclude Include="Weather.h" />
+    <ClInclude Include="WeatherRegion.h" />
+    <ClInclude Include="ActionDefine.h" />
+    <ClInclude Include="Network\AllMsg.h" />
+    <ClInclude Include="..\share\define.h" />
+    <ClInclude Include="I_MapData.h" />
+    <ClInclude Include="..\share\I_Shell.h" />
+    <ClInclude Include="..\share\networkdef.h" />
+    <ClInclude Include="..\share\protocol.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

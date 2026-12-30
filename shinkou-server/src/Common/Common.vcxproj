@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32"><Configuration>Debug</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32"><Configuration>Release</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{736CAC89-3CCF-440C-B75A-523E3D898CC5}</ProjectGuid>
+    <RootNamespace>Common</RootNamespace>
+    <ProjectName>Common</ProjectName>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <Import Project="..\..\props\shinkou-server.props" />
+  <ItemDefinitionGroup>
+    <ClCompile><PreprocessorDefinitions>_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions></ClCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="BaseFunc.cpp" />
+    <ClCompile Include="common.cpp" />
+    <ClCompile Include="IniFile.cpp" />
+    <ClCompile Include="logfile.cpp" />
+    <ClCompile Include="MyHeap.cpp" />
+    <ClCompile Include="NetStringPacker.cpp" />
+    <ClCompile Include="..\Shims\RuntimeClock.cpp" />
+    <ClCompile Include="..\Shims\RuntimeStart.cpp" />
+    <ClCompile Include="ThreadBase.cpp" />
+    <ClCompile Include="TimeOut.cpp" />
+    <ClCompile Include="VarType.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Array.h" />
+    <ClInclude Include="AutoLink.h" />
+    <ClInclude Include="AutoLinkSet.h" />
+    <ClInclude Include="AutoPtr.h" />
+    <ClInclude Include="BaseFunc.h" />
+    <ClInclude Include="basetype.h" />
+    <ClInclude Include="common.h" />
+    <ClInclude Include="GameObjArray.h" />
+    <ClInclude Include="GameObjSet.h" />
+    <ClInclude Include="Index.h" />
+    <ClInclude Include="IniFile.h" />
+    <ClInclude Include="logfile.h" />
+    <ClInclude Include="mycom.h" />
+    <ClInclude Include="MyHeap.h" />
+    <ClInclude Include="MyStack.h" />
+    <ClInclude Include="NetStringPacker.h" />
+    <ClInclude Include="..\Shims\RuntimeClock.h" />
+    <ClInclude Include="..\Shims\RuntimeNumber.h" />
+    <ClInclude Include="..\Shims\RuntimeStart.h" />
+    <ClInclude Include="T_MyQueue.h" />
+    <ClInclude Include="T_SafePtr.h" />
+    <ClInclude Include="T_SingleMap.h" />
+    <ClInclude Include="ThreadBase.h" />
+    <ClInclude Include="TickOver.h" />
+    <ClInclude Include="TimeOut.h" />
+    <ClInclude Include="VarType.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

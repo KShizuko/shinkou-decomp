@@ -1,0 +1,82 @@
+#ifndef		_MSGUSERSTATUS_H_
+#define		_MSGUSERSTATUS_H_
+
+#include "NetMsg.h"
+
+enum {  _USERATTRIB_LIFE				= 0,
+		_USERATTRIB_MAXLIFE,
+		_USERATTRIB_MANA				= 2,
+		_USERATTRIB_MAXMANA,
+		_USERATTRIB_MONEY				= 4,
+		_USERATTRIB_EXP,
+		_USERATTRIB_PK					= 6,
+		_USERATTRIB_PORFESSION,
+		_USERATTRIB_ENERGY				= 9,
+		_USERATTRIB_MONEYSAVED			= 10,
+		_USERATTRIB_ADDPOINT,
+		_USERATTRIB_LOOKFACE			= 12,
+		_USERATTRIB_LEV,
+		_USERATTRIB_SOUL				= 14,
+		_USERATTRIB_HEALTH,
+		_USERATTRIB_FORCE				= 16,
+		_USERATTRIB_DEX					= 17,
+		_USERATTRIB_PROFFER				= 20,
+		_USERATTRIB_QUESTTEXT			= 21,
+		_USERATTRIB_QUESTSECS			= 22,
+		_USERATTRIB_MERCENARYEXP		= 23,
+		_USERATTRIB_VIRTUE				= 24,
+		_USERATTRIB_KEEPEFFECT			= 26,
+		_USERATTRIB_HAIR,
+		_USERATTRIB_XP					= 28,
+		_USERATTRIB_MEDALSELECTED		= 29,
+		_USERATTRIB_HONORTITLESELECTED	= 30,
+		_USERATTRIB_MERCENARYRANK		= 31,
+		_USERATTRIB_MANTLE				= 32,
+		_USERATTRIB_KEEPEFFECT2			= 36,
+
+		_USERATTRIB_SERVERONLY			= 100,
+		_USERATTRIB_SPEED				= 100,
+		_USERATTRIB_SIZEADD,
+		_USERATTRIB_SUPERMAP_ORDER,
+		_USERATTRIB_ACTIONSPEED,
+		_USERATTRIB_TUTOR_EXP,
+		_USERATTRIB_TUTOR_LEVEL,
+		_USERATTRIB_MAXENERGY,
+
+		_USERATTRIB_NONE	= -1,
+};
+
+typedef struct 
+{
+	DWORD	ucAttributeType;
+	DWORD	dwAttributeData;
+}UserAttribStruct;
+
+class CMsgUserAttrib : public CNetMsg
+{
+public:
+	CMsgUserAttrib();
+	virtual ~CMsgUserAttrib();
+
+public:
+	BOOL	Create(OBJID idUsre, int nAction, DWORD dwAttrib);
+	BOOL	Append(int nAction, DWORD dwAttrib);
+
+public:
+	BOOL			Create		(char* pMsgBuf, DWORD dwSize);
+	void			Process		(CGameSocket* pSocket);
+
+private:
+	typedef struct
+	{
+		MSGHEAD_DEFINE
+
+		OBJID				idUser;
+		DWORD				dwAttributeNum;
+		UserAttribStruct	setUserAttrib[1];
+	}MSG_Info;
+	
+	MSG_Info*	m_pInfo;
+};
+
+#endif

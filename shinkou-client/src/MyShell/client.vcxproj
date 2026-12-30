@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{A1B2C3D4-0005-4000-8000-000000000005}</ProjectGuid>
+    <RootNamespace>client</RootNamespace>
+    <Keyword>MFCProj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Debug'">true</UseDebugLibraries>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Release'">false</UseDebugLibraries>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <Import Project="..\..\props\shinkou.props" />
+  <PropertyGroup>
+    <TargetName>belief</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <ExceptionHandling>Async</ExceptionHandling>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ShinkouRoot)src\3DBaseCode;$(ShinkouRoot)src\3dgamemap;$(ShinkouRoot)src\3drole;$(ShinkouRoot)src\3drole\Network;$(ShinkouRoot)src\C3_CORE_DLL\include;$(ShinkouRoot)src\NDSound;$(ShinkouRoot)src\DataModule;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies>$(ShinkouRoot)bin\$(Configuration)\C3_CORE_DLL.lib;$(ShinkouRoot)bin\$(Configuration)\NDsound.lib;$(ShinkouRoot)bin\$(Configuration)\DataModule.lib;ws2_32.lib;winmm.lib;dinput8.lib;dxguid.lib;wininet.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="MyShell.cpp" />
+    <ClInclude Include="..\3DBaseCode\mouse.H" />
+    <ClInclude Include="..\3DBaseCode\BaseFunc.h" />
+    <ClInclude Include="..\3drole\Network\NetworkDef.h" />
+    <ClInclude Include="..\3DBaseCode\TxtMsgSet.h" />
+    <ClInclude Include="..\3drole\GameMsg.h" />
+    <ClInclude Include="..\3drole\Network\EncryptClient.h" />
+    <ClInclude Include="..\3drole\Network\Socket.h" />
+    <ClInclude Include="..\3drole\Network\NetMsg.h" />
+    <ClInclude Include="..\3DBaseCode\AlphaMask.h" />
+    <ClInclude Include="..\3DBaseCode\ND_Bitmap.h" />
+    <ClInclude Include="..\3dgamemap\MapObj.h" />
+    <ClInclude Include="..\3dgamemap\Path.h" />
+    <ClInclude Include="..\3DBaseCode\IRoleView.h" />
+    <ClInclude Include="..\3drole\AniEffect.h" />
+    <ClInclude Include="..\3drole\SayHello.h" />
+    <ClInclude Include="..\3drole\FloatingStr.h" />
+    <ClInclude Include="..\3DBaseCode\Game3DEffectEx.h" />
+    <ClInclude Include="..\3drole\ZoomNum.h" />
+    <ClInclude Include="..\3drole\Role.h" />
+    <ClInclude Include="..\3drole\EncryptData.h" />
+    <ClInclude Include="..\3drole\ImageString.h" />
+    <ClInclude Include="..\3drole\FDword.h" />
+    <ClInclude Include="..\3drole\Player.h" />
+    <ClInclude Include="..\3drole\MagicData.h" />
+    <ClInclude Include="..\3drole\Magic.h" />
+    <ClInclude Include="..\3DBaseCode\Ani.h" />
+    <ClInclude Include="..\3DBaseCode\3DEffect.h" />
+    <ClInclude Include="..\3DBaseCode\StrRes.h" />
+    <ClInclude Include="..\3DBaseCode\GameDataSet.h" />
+    <ClInclude Include="..\3DBaseCode\3DRoleData.h" />
+    <ClInclude Include="..\3drole\Pet.h" />
+    <ClInclude Include="..\3drole\Friend.h" />
+    <ClInclude Include="..\3drole\Enemy.h" />
+    <ClInclude Include="..\3drole\ItemData.h" />
+    <ClInclude Include="..\3dgamemap\2DMapObj.h" />
+    <ClInclude Include="..\3dgamemap\2DMapItem.h" />
+    <ClInclude Include="..\3drole\Item.h" />
+    <ClInclude Include="..\3drole\Trade.h" />
+    <ClInclude Include="..\3drole\Package.h" />
+    <ClInclude Include="..\3drole\Bank.h" />
+    <ClInclude Include="..\3drole\XpCounterDown.h" />
+    <ClInclude Include="..\3drole\WeaponSkill.h" />
+    <ClInclude Include="..\3drole\TaskDialog.h" />
+    <ClInclude Include="..\3drole\Team.h" />
+    <ClInclude Include="..\3drole\Professional.h" />
+    <ClInclude Include="..\3drole\Booth.h" />
+    <ClInclude Include="..\3drole\BoothManager.h" />
+    <ClInclude Include="..\3DBaseCode\NetStringPacker.h" />
+    <ClInclude Include="..\3drole\Bulletin.h" />
+    <ClInclude Include="..\3drole\Dummy.h" />
+    <ClInclude Include="..\3drole\DiceManager.h" />
+    <ClInclude Include="..\3drole\Check.h" />
+    <ClInclude Include="..\3DBaseCode\MyTimer.h" />
+    <ClInclude Include="..\3drole\Hero.h" />
+    <ClInclude Include="..\3dgamemap\MagicEffect.h" />
+    <ClInclude Include="..\3drole\GamePlayerSet.h" />
+    <ClInclude Include="..\3drole\Entrance.h" />
+    <ClInclude Include="..\3drole\Network\MsgAction.h" />
+    <ClInclude Include="..\3drole\Network\MsgTalk.h" />
+    <ClInclude Include="..\3drole\Network\MsgInteract.h" />
+    <ClInclude Include="..\3drole\Network\MsgWalk.h" />
+    <ClInclude Include="..\3drole\Network\MsgMapItem.h" />
+    <ClInclude Include="..\3drole\Network\MsgName.h" />
+    <ClInclude Include="..\3drole\Network\MsgSyndicate.h" />
+    <ClInclude Include="..\3drole\Network\MsgNpcInfo.h" />
+    <ClInclude Include="..\3drole\Network\MsgNpc.h" />
+    <ClInclude Include="..\3drole\Network\MsgItem.h" />
+    <ClInclude Include="..\3drole\Network\MsgPackage.h" />
+    <ClInclude Include="..\3drole\Network\MsgGemEmbed.h" />
+    <ClInclude Include="..\3drole\MsgDataArray.h" />
+    <ClInclude Include="..\3drole\Network\MsgFuse.h" />
+    <ClInclude Include="..\3drole\Network\MsgDice.h" />
+    <ClInclude Include="..\3drole\Network\MsgFriend.h" />
+    <ClInclude Include="..\3drole\Network\MsgTeam.h" />
+    <ClInclude Include="..\3drole\Network\MsgBoard.h" />
+    <ClInclude Include="..\3drole\Network\MsgTaskDialog.h" />
+    <ClInclude Include="..\3drole\Network\MsgFriendInfo.h" />
+    <ClInclude Include="..\3drole\Network\MsgTime.h" />
+    <ClInclude Include="..\3drole\MsgPetInfo.h" />
+    <ClInclude Include="..\3drole\Network\MsgSynMemberInfo.h" />
+    <ClInclude Include="..\3drole\Network\MsgMapInfo.h" />
+    <ClInclude Include="..\3drole\Network\MsgNpcInfoEx.h" />
+    <ClInclude Include="..\3drole\MsgItemInfoEx.h" />
+    <ClInclude Include="..\3drole\Network\MsgSyndicateAttributeInfo.h" />
+    <ClInclude Include="..\3drole\Network\MsgMagicInfo.h" />
+    <ClInclude Include="..\3drole\Network\MsgMagicEffect.h" />
+    <ClInclude Include="..\3drole\Network\MsgFlushExp.h" />
+    <ClInclude Include="..\3drole\Network\MsgWeather.h" />
+    <ClInclude Include="..\3drole\Network\MsgTeamMember.h" />
+    <ClInclude Include="..\3drole\Network\MsgConnect.h" />
+    <ClInclude Include="..\3drole\MsgWalkEx.h" />
+    <ClInclude Include="..\3drole\Network\MsgAccount.h" />
+    <ClInclude Include="..\3drole\Network\MsgWeaponSkill.h" />
+    <ClInclude Include="..\3drole\Network\MsgTrade.h" />
+    <ClInclude Include="..\3drole\Network\MsgUserAttrib.h" />
+    <ClInclude Include="..\3drole\Network\MsgItemInfo.h" />
+    <ClInclude Include="..\3drole\Network\MsgUserInfo.h" />
+    <ClInclude Include="..\3drole\Network\MsgTick.h" />
+    <ClInclude Include="..\3drole\Network\MsgPlayer.h" />
+    <ClInclude Include="..\3drole\Network\MsgLogin.h" />
+    <ClInclude Include="..\3drole\Network\MsgAllot.h" />
+    <ClInclude Include="..\3drole\Network\AllMsg.h" />
+    <ClInclude Include="..\3dgamemap\Radar.h" />
+    <ClInclude Include="..\3dgamemap\MapLayer.h" />
+    <ClInclude Include="..\3dgamemap\2DMapCoverObj.h" />
+    <ClInclude Include="..\3dgamemap\Layer.h" />
+    <ClInclude Include="..\3dgamemap\2DMapTerrainObjPart.h" />
+    <ClInclude Include="..\3dgamemap\2DMapTerrainObj.h" />
+    <ClInclude Include="..\3dgamemap\3DMapObj.h" />
+    <ClInclude Include="..\3DBaseCode\3DRolePart.h" />
+    <ClInclude Include="..\3DBaseCode\3DSimpleObj.h" />
+    <ClInclude Include="..\3dgamemap\3DMapEffect.h" />
+    <ClInclude Include="..\3dgamemap\MapSound.h" />
+    <ClInclude Include="..\3dgamemap\InteractiveLayer.h" />
+    <ClInclude Include="..\3dgamemap\PuzzleBmp.h" />
+    <ClInclude Include="..\3dgamemap\2DMapRegion.h" />
+    <ClInclude Include="..\3dgamemap\TerrainLayer.h" />
+    <ClInclude Include="..\3dgamemap\MapItemManager.h" />
+    <ClInclude Include="..\3dgamemap\MagicEffectManager.h" />
+    <ClInclude Include="..\3dgamemap\TerrainEffectManager.h" />
+    <ClInclude Include="..\3dgamemap\IInfoView.h" />
+    <ClInclude Include="..\3dgamemap\InfoViewManager.h" />
+    <ClInclude Include="..\3dgamemap\TerrainObjManager.h" />
+    <ClInclude Include="..\3dgamemap\3DGameMap.h" />
+    <ClInclude Include="..\3drole\Register.h" />
+    <ClInclude Include="..\3drole\ShopData.h" />
+    <ClInclude Include="..\3drole\Shop.h" />
+    <ClInclude Include="..\3dgamemap\firebug.h" />
+    <ClInclude Include="..\3dgamemap\cloud.h" />
+    <ClInclude Include="..\3dgamemap\weather.h" />
+    <ClInclude Include="..\3dgamemap\airbubble.h" />
+    <ClInclude Include="..\3dgamemap\SkyLayer.h" />
+    <ClInclude Include="..\3dgamemap\Rose.h" />
+    <ClInclude Include="..\3dgamemap\PatternRose.h" />
+    <ClInclude Include="..\3dgamemap\FloorLayer.h" />
+    <ClInclude Include="..\3dgamemap\SkyRose.h" />
+    <ClInclude Include="..\3drole\ImgNumCounter.h" />
+    <ClInclude Include="..\3DBaseCode\3DWeapon.h" />
+    <ClInclude Include="..\3DBaseCode\3DArmor.h" />
+    <ClInclude Include="..\3DBaseCode\3DMount.h" />
+    <ClInclude Include="..\3DBaseCode\3DArmet.h" />
+    <ClInclude Include="..\3DBaseCode\3DRole.h" />
+    <ClInclude Include="..\3drole\3DSimpleRole.h" />
+    <ClInclude Include="..\3DBaseCode\Physics.h" />
+    <ClInclude Include="..\3dgamemap\3DMapSimpleObj.h" />
+    <ClInclude Include="..\3dgamemap\StringInfoView.h" />
+    <ClInclude Include="..\3dgamemap\AniInfoView.h" />
+    <ClInclude Include="..\3dgamemap\2DMapPuzzleObj.h" />
+    <ClInclude Include="..\3dgamemap\SurfaceLayer.h" />
+    <ClInclude Include="..\3dgamemap\3DMagicMapItem.h" />
+    <ClInclude Include="..\3dgamemap\3DMapItem.h" />
+    <ClInclude Include="..\3dgamemap\2DMapSceneObj.h" />
+    <ClInclude Include="..\3dgamemap\SceneLayer.h" />
+    <ClInclude Include="..\3DBaseCode\MagicItem.h" />
+    <ClInclude Include="..\3DBaseCode\SynStone.h" />
+    <ClInclude Include="..\3DBaseCode\3DTaskNpc.h" />
+    <ClInclude Include="..\3DBaseCode\BoothNpc.h" />
+    <ClInclude Include="..\3DBaseCode\3DTarget.h" />
+    <ClInclude Include="..\3DBaseCode\DiceView.h" />
+    <ClInclude Include="..\3DBaseCode\3DStatuary.h" />
+    <ClInclude Include="..\3drole\TerrainNpcView.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="shinkou_runtime.h" />
+    <ClInclude Include="MyShell.h" />
+    <ClInclude Include="MyButton.h" />
+    <ClInclude Include="MyCheck.h" />
+    <ClInclude Include="MyScrollButton.h" />
+    <ClInclude Include="MyCombo.h" />
+    <ClInclude Include="MyEdit.h" />
+    <ClInclude Include="MyGrid.h" />
+    <ClInclude Include="MyImage.h" />
+    <ClInclude Include="MyList.h" />
+    <ClInclude Include="MyProgress.h" />
+    <ClInclude Include="MySlider.h" />
+    <ClInclude Include="MyStatic.h" />
+    <ClInclude Include="TestStatic.h" />
+    <ClInclude Include="WebBrowser.h" />
+    <ClInclude Include="DlgLogo.h" />
+    <ClInclude Include="DlgDiceList.h" />
+    <ClInclude Include="DlgMipmap.h" />
+    <ClInclude Include="DlgPk.h" />
+    <ClInclude Include="DlgProgress.h" />
+    <ClInclude Include="DlgProIntro.h" />
+    <ClInclude Include="DlgGemRepair.h" />
+    <ClInclude Include="DlgMountDye.h" />
+    <ClInclude Include="DlgHawk.h" />
+    <ClInclude Include="DlgOther.h" />
+    <ClInclude Include="MenuGroup.h" />
+    <ClInclude Include="DlgTitleBar.h" />
+    <ClInclude Include="DlgBag.h" />
+    <ClInclude Include="MenuTalk.h" />
+    <ClInclude Include="DlgEmblemBuy.h" />
+    <ClInclude Include="DlgMsg.h" />
+    <ClInclude Include="DlgMsgSend.h" />
+    <ClInclude Include="DlgLay.h" />
+    <ClInclude Include="DlgHelp.h" />
+    <ClInclude Include="DlgInsHelp.h" />
+    <ClInclude Include="DlgEnmState.h" />
+    <ClInclude Include="DlgEnemy.h" />
+    <ClInclude Include="DlgMpcGoods.h" />
+    <ClInclude Include="DlgMsgReceive.h" />
+    <ClInclude Include="DlgNpcBuy.h" />
+    <ClInclude Include="DlgFriend.h" />
+    <ClInclude Include="DlgEffigy.h" />
+    <ClInclude Include="DlgIdentify.h" />
+    <ClInclude Include="DlgImprove.h" />
+    <ClInclude Include="DlgNpcFace.h" />
+    <ClInclude Include="DlgDepot.h" />
+    <ClInclude Include="DlgMagic.h" />
+    <ClInclude Include="DlgGroup.h" />
+    <ClInclude Include="DlgKongfu.h" />
+    <ClInclude Include="DlgLevWord.h" />
+    <ClInclude Include="DlgEmbed.h" />
+    <ClInclude Include="DlgHotkey.h" />
+    <ClInclude Include="DlgSkill.h" />
+    <ClInclude Include="DlgSetup_Graph.h" />
+    <ClInclude Include="DlgSetup_Music.h" />
+    <ClInclude Include="DlgTrade.h" />
+    <ClInclude Include="DlgLog.h" />
+    <ClInclude Include="..\3drole\Network\MsgRegister.h" />
+    <ClInclude Include="DlgRoleCreate.h" />
+    <ClInclude Include="DlgQuery_Medal.h" />
+    <ClInclude Include="DlgNpcEquip.h" />
+    <ClInclude Include="DlgQuest.h" />
+    <ClInclude Include="DlgSetup.h" />
+    <ClInclude Include="DlgTask.h" />
+    <ClInclude Include="DlgXp.h" />
+    <ClInclude Include="DlgQuery_Attr.h" />
+    <ClInclude Include="DlgQuery_Role.h" />
+    <ClInclude Include="DlgQuery_Head.h" />
+    <ClInclude Include="DlgQuery_Title.h" />
+    <ClInclude Include="DlgChat.h" />
+    <ClInclude Include="DlgConfirm.h" />
+    <ClInclude Include="DlgDice.h" />
+    <ClInclude Include="DlgTalk.h" />
+    <ClInclude Include="DlgMpcBooth.h" />
+    <ClInclude Include="DlgContact.h" />
+    <ClInclude Include="DlgContactFriend.h" />
+    <ClInclude Include="DlgContactKnightage.h" />
+    <ClInclude Include="DlgContactKnightageArmy.h" />
+    <ClInclude Include="DlgContactKnightageBasic.h" />
+    <ClInclude Include="DlgContactKnightageConnect.h" />
+    <ClInclude Include="DlgContactKnightageFunction.h" />
+    <ClInclude Include="DlgContactKnightageMember.h" />
+    <ClInclude Include="DlgContactKnightageSub.h" />
+    <ClInclude Include="DlgContactTeacher.h" />
+    <ClInclude Include="DlgQGood.h" />
+    <ClInclude Include="..\3DBaseCode\GameInput.h" />
+    <ClInclude Include="DlgLogin.h" />
+    <ClInclude Include="DlgQuery.h" />
+    <ClInclude Include="DlgMain.h" />
+    <ClInclude Include="MyShellDlg.h" />
+    <ClInclude Include="BkWnd.h" />
+    <ClInclude Include="..\3drole\RC5_321216.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="MyShell.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\clientlib.vcxproj">
+      <Project>{A1B2C3D4-0007-4000-8000-000000000007}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\C3_CORE_DLL\c3core.vcxproj">
+      <Project>{A1B2C3D4-0003-4000-8000-000000000003}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+    <ProjectReference Include="..\NDSound\ndsound.vcxproj">
+      <Project>{A1B2C3D4-0001-4000-8000-000000000001}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+    <ProjectReference Include="..\DataModule\datamodule.vcxproj">
+      <Project>{A1B2C3D4-0008-4000-8000-000000000008}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

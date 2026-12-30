@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{A1B2C3D4-0006-4000-8000-000000000006}</ProjectGuid>
+    <RootNamespace>client_tests</RootNamespace>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectSubType>NativeUnitTestProject</ProjectSubType>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Debug'">true</UseDebugLibraries>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Release'">false</UseDebugLibraries>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <Import Project="..\..\props\shinkou.props" />
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(VCInstallDir)Auxiliary\VS\UnitTest\include;$(ShinkouRoot)src\MyShell;$(ShinkouRoot)src\3DBaseCode;$(ShinkouRoot)src\3dgamemap;$(ShinkouRoot)src\3drole;$(ShinkouRoot)src\3drole\Network;$(ShinkouRoot)src\C3_CORE_DLL\include;$(ShinkouRoot)src\NDSound;$(ShinkouRoot)src\DataModule;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <UseFullPaths>true</UseFullPaths>
+    </ClCompile>
+    <Link>
+      <AdditionalLibraryDirectories>$(VCInstallDir)Auxiliary\VS\UnitTest\lib\x86;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>$(ShinkouRoot)bin\$(Configuration)\C3_CORE_DLL.lib;$(ShinkouRoot)bin\$(Configuration)\NDsound.lib;$(ShinkouRoot)bin\$(Configuration)\DataModule.lib;ws2_32.lib;winmm.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\clientlib.vcxproj">
+      <Project>{A1B2C3D4-0007-4000-8000-000000000007}</Project>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="BaseFunc_tests.cpp" />
+    <ClCompile Include="shinkou_runtime_tests.cpp">
+      <ExceptionHandling>Async</ExceptionHandling>
+    </ClCompile>
+    <ClCompile Include="NetMsg_tests.cpp" />
+    <ClCompile Include="ND_Bitmap_tests.cpp" />
+    <ClCompile Include="Role_tests.cpp" />
+    <ClCompile Include="EncryptData_tests.cpp" />
+    <ClCompile Include="Player_tests.cpp" />
+    <ClCompile Include="Magic_tests.cpp" />
+    <ClCompile Include="Ani_tests.cpp" />
+    <ClCompile Include="ItemData_tests.cpp" />
+    <ClCompile Include="Bank_tests.cpp" />
+    <ClCompile Include="MyTimer_tests.cpp" />
+    <ClCompile Include="MagicEffect_tests.cpp" />
+    <ClCompile Include="NetCmd_tests.cpp" />
+    <ClCompile Include="MsgAction_tests.cpp" />
+    <ClCompile Include="MsgTalk_tests.cpp" />
+    <ClCompile Include="MsgInteract_tests.cpp" />
+    <ClCompile Include="MsgWalk_tests.cpp" />
+    <ClCompile Include="MsgMapItem_tests.cpp" />
+    <ClCompile Include="MsgName_tests.cpp" />
+    <ClCompile Include="MsgSyndicate_tests.cpp" />
+    <ClCompile Include="MsgNpcInfo_tests.cpp" />
+    <ClCompile Include="MsgNpc_tests.cpp" />
+    <ClCompile Include="MsgItem_tests.cpp" />
+    <ClCompile Include="MsgPackage_tests.cpp" />
+    <ClCompile Include="MsgGemEmbed_tests.cpp" />
+    <ClCompile Include="MsgDataArray_tests.cpp" />
+    <ClCompile Include="MsgFuse_tests.cpp" />
+    <ClCompile Include="MsgDice_tests.cpp" />
+    <ClCompile Include="MsgFriend_tests.cpp" />
+    <ClCompile Include="MsgTeam_tests.cpp" />
+    <ClCompile Include="MsgBoard_tests.cpp" />
+    <ClCompile Include="MsgTaskDialog_tests.cpp" />
+    <ClCompile Include="MsgFriendInfo_tests.cpp" />
+    <ClCompile Include="MsgTime_tests.cpp" />
+    <ClCompile Include="MsgPetInfo_tests.cpp" />
+    <ClCompile Include="MsgSynMemberInfo_tests.cpp" />
+    <ClCompile Include="MsgMapInfo_tests.cpp" />
+    <ClCompile Include="MsgNpcInfoEx_tests.cpp" />
+    <ClCompile Include="MsgItemInfoEx_tests.cpp" />
+    <ClCompile Include="MsgSyndicateAttributeInfo_tests.cpp" />
+    <ClCompile Include="MsgMagicInfo_tests.cpp" />
+    <ClCompile Include="MsgMagicEffect_tests.cpp" />
+    <ClCompile Include="MsgFlushExp_tests.cpp" />
+    <ClCompile Include="MsgWeather_tests.cpp" />
+    <ClCompile Include="MsgTeamMember_tests.cpp" />
+    <ClCompile Include="MsgConnect_tests.cpp" />
+    <ClCompile Include="MsgWalkEx_tests.cpp" />
+    <ClCompile Include="MsgAccount_tests.cpp" />
+    <ClCompile Include="MsgWeaponSkill_tests.cpp" />
+    <ClCompile Include="MsgTrade_tests.cpp" />
+    <ClCompile Include="MsgUserAttrib_tests.cpp" />
+    <ClCompile Include="MsgItemInfo_tests.cpp" />
+    <ClCompile Include="MsgUserInfo_tests.cpp" />
+    <ClCompile Include="MsgTick_tests.cpp" />
+    <ClCompile Include="MsgPlayer_tests.cpp" />
+    <ClCompile Include="MsgLogin_tests.cpp" />
+    <ClCompile Include="MsgAllot_tests.cpp" />
+    <ClCompile Include="AllMsg_tests.cpp" />
+    <ClCompile Include="Layer_tests.cpp" />
+    <ClCompile Include="TerrainLayer_tests.cpp" />
+    <ClCompile Include="TerrainEffectManager_tests.cpp" />
+    <ClCompile Include="Physics_tests.cpp" />
+    <ClCompile Include="3DMapSimpleObj_tests.cpp" />
+    <ClCompile Include="BoothNpc_tests.cpp" />
+    <ClCompile Include="MyShell_tests.cpp" />
+    <ClCompile Include="WebBrowser_tests.cpp" />
+    <ClCompile Include="MsgRegister_tests.cpp" />
+    <ClCompile Include="DlgConfirm_tests.cpp" />
+    <ClCompile Include="MyShellDlg_tests.cpp" />
+    <ClCompile Include="RC5_321216_tests.cpp" />
+    <ClCompile Include="StrRes_tests.cpp" />
+    <ClCompile Include="TxtMsgSet_tests.cpp" />
+    <ClCompile Include="NetStringPacker_methods_tests.cpp" />
+    <ClCompile Include="Package_methods_tests.cpp" />
+    <ClCompile Include="TaskDialog_methods_tests.cpp" />
+    <ClCompile Include="AlphaMask_methods_tests.cpp" />
+    <ClCompile Include="Path_methods_tests.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\MyShell\client.vcxproj">
+      <Project>{A1B2C3D4-0005-4000-8000-000000000005}</Project>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

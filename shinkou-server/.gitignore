@@ -1,0 +1,14 @@
+bin/
+obj/
+vendor/build/
+database/client/
+distributable/**/*.exe
+distributable/**/*.log
+distributable/**/*.txt
+distributable/**/syslog/
+distributable/GameServer/map/
+distributable/GameServer/ini/
+distributable/GameServer/gmlog/
+.vs/
+*.user
+TestResults/

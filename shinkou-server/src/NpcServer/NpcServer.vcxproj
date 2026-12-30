@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32"><Configuration>Debug</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32"><Configuration>Release</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{3595FEA5-AEA0-4649-A13D-EEE10D52CB75}</ProjectGuid>
+    <RootNamespace>NpcServer</RootNamespace>
+    <ProjectName>NpcServer</ProjectName>
+    <Keyword>MFCProj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <UseOfMfc>Static</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <Import Project="..\..\props\shinkou-server.props" />
+  <Import Project="..\..\props\shinkou-common.props" />
+  <Import Project="..\..\props\shinkou-connector.props" />
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>..\common;..\comm;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>_DDNPC_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <ResourceCompile>
+      <Culture>0x0804</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>ws2_32.lib;winmm.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="ClientSocket.cpp" />
+    <ClCompile Include="KernelThread.cpp" />
+    <ClCompile Include="NpcServer.cpp" />
+    <ClCompile Include="NpcServerDlg.cpp" />
+    <ClCompile Include="StdAfx.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="ClientSocket.h" />
+    <ClInclude Include="KernelThread.h" />
+    <ClInclude Include="NpcServer.h" />
+    <ClInclude Include="NpcServerDlg.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="StdAfx.h" />
+    <ClInclude Include="I_Shell.h" />
+    <ClInclude Include="protocol.h" />
+    <ClInclude Include="typedef.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="NpcServer.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="res\NpcServer.rc2" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="res\NpcServer.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Comm\Comm.vcxproj">
+      <Project>{5FB92D39-50E0-4DBC-A8A1-B7161ECCE460}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\Common\Common.vcxproj">
+      <Project>{736CAC89-3CCF-440C-B75A-523E3D898CC5}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\GameBaseCodeMT\GameBaseCodeMT.vcxproj">
+      <Project>{4619384E-4541-4591-B002-33DDC20BACD0}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\MapData\MapData.vcxproj">
+      <Project>{EE30110E-1114-4CCA-81D8-F12476FA609E}</Project>
+    </ProjectReference>
+    <ProjectReference Include="NpcKernel\NpcKernel.vcxproj">
+      <Project>{8F6DFE6C-C067-4F84-898E-81D815BEC8C2}</Project>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>
